@@ -1,0 +1,28 @@
+print("hello world!")
+print("yk what, i spent my time just to figure out how to interperate python in vscode. 2 hours !!!!!!")
+#below is the variable
+Phainons_current_cycles = 0
+Cycles_PhainonHaveToGoThrough = 33550337
+i = 0
+
+#below is the loop(my creation) hsr reference
+while Phainons_current_cycles <= Cycles_PhainonHaveToGoThrough - 2:
+    print(Phainons_current_cycles)
+    print("im sorry, and goodbye everyone")
+    Phainons_current_cycles += 2096896
+
+print(Phainons_current_cycles)
+
+#normal loop below
+for i in range(4):
+    print(i)
+
+#branching
+Hsr_current_meta = ["Phainon", "Anaxa", "castorice", "tribbie", "The herta"]
+
+if "firefly" in Hsr_current_meta:
+    print("Playable patch, nice")
+elif "mydei" in Hsr_current_meta:
+    print("gpp deh")
+else:
+    print("woi hoyok, perbaiki game anda!!!")
